@@ -2,6 +2,15 @@
 
 Сервис подбирает три товара для главной страницы интернет-магазина по идентификатору посетителя.
 
+## Материалы проекта
+
+- [Ноутбук с исследованием и моделированием](./e_commerce.ipynb)
+- [Презентация результатов](./presentation.pdf)
+- [Исходный код рекомендательного сервиса](./recommender_service/)
+- [Docker-образ сервиса (648 МБ)](https://github.com/Ksuchilda/Data_science/releases/download/retailrocket-v1.0/retailrocket-recommender-1.0.tar)
+- [Артефакты модели (60 МБ)](https://github.com/Ksuchilda/Data_science/releases/download/retailrocket-v1.0/features.joblib)
+- [GitHub Release v1.0](https://github.com/Ksuchilda/Data_science/releases/tag/retailrocket-v1.0)
+
 ## Содержание
 
 1. [Постановка задачи](#1-постановка-задачи)
@@ -242,9 +251,8 @@ python -m uvicorn main:app --host 127.0.0.1 --port 8000
 
 | Сценарий | Необходимые файлы |
 |---|---|
-| Запуск готового сервиса | `retailrocket-recommender-1.0.tar` (около 648 МБ). Модель и данные уже внутри образа |
-| Сборка из исходного кода | `features.joblib` (около 60 МБ) и исходный код соответствующей версии с `model.json` |
-
+| Запуск готового сервиса | [Docker-образ (648 МБ)](https://github.com/Ksuchilda/Data_science/releases/download/retailrocket-v1.0/retailrocket-recommender-1.0.tar). Модель и данные уже включены в образ |
+| Сборка из исходного кода | [features.joblib (60 МБ)](https://github.com/Ksuchilda/Data_science/releases/download/retailrocket-v1.0/features.joblib) и исходный код сервиса с обученной моделью `model.json` |
 ### Готовый образ
 
 В каталоге со скачанным архивом выполните
